@@ -28,5 +28,11 @@ The Teensy Loader makes getting code into your Teensy easy. Just press and relea
 Automatic mode downloads and reboots to your code the instant your computer detects HalfKay. The latest version of 
 your code is always used. Just press the button and within 1 to 2 seconds your latest code is running!
 
-## Detail 
-For more Details you can visit the site : https://www.pjrc.com
+## Getting Started and more Details
+
+For more Details you can visit the site :
+https://www.pjrc.com
+https://www.youtube.com/watch?v=ze-HiCr5s60 ( Installation for linux )
+https://www.youtube.com/watch?v=QjzIClyx5ak ( Installation for Windows )
+http://www.pjrc.com/teensy/td_download.html ( for setup ) i am using arduino 1.6.7 ( Compatible for me )
+
