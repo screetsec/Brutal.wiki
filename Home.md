@@ -31,8 +31,8 @@ your code is always used. Just press the button and within 1 to 2 seconds your l
 ## Getting Started and more Details
 
 For more Details you can visit the site :
-https://www.pjrc.com
-https://www.youtube.com/watch?v=ze-HiCr5s60 ( Installation for linux )
-https://www.youtube.com/watch?v=QjzIClyx5ak ( Installation for Windows )
-http://www.pjrc.com/teensy/td_download.html ( for setup ) i am using arduino 1.6.7 ( Compatible for me )
+* https://www.pjrc.com
+* https://www.youtube.com/watch?v=ze-HiCr5s60 ( Installation for linux )
+* https://www.youtube.com/watch?v=QjzIClyx5ak ( Installation for Windows )
+* http://www.pjrc.com/teensy/td_download.html ( for setup ) i am using arduino 1.6.7 ( Compatible for me )
 
