@@ -39,7 +39,9 @@ The Teensyduino installer adds the necessary support files to Arduino.
 ![teensyduino_installer](https://cloud.githubusercontent.com/assets/17976841/20053671/3fd93a04-a50c-11e6-88d3-98a0bac34d31.png)
 
 On Windows, this driver allows to you access the serial device type. This step is not necessary and does not appear on Mac OS-X and Linux.
+
 ![teensyduino_installer_2](https://cloud.githubusercontent.com/assets/17976841/20053674/4037b264-a50c-11e6-8fb3-d7b974683711.png)
+
 Select the location where you extracted the Arduino Software. The Next button will only activate when a supported version of the Arduino Software is found.
 ![teensyduino_installer_3](https://cloud.githubusercontent.com/assets/17976841/20053673/4031e44c-a50c-11e6-8d75-eed605383b07.png)
 Teensyduino can automatically install many libraries that are tested and verified to work with Teensy.
