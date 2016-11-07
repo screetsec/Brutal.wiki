@@ -55,3 +55,7 @@ The installer will copy all the necessary files into your Arduino Software.
 
 When installation is finished, you will see this final screen. Just click Done to quit the installer.
 
+## Video Installer
+
+* https://www.youtube.com/watch?v=ze-HiCr5s60 ( Installation for linux )
+* https://www.youtube.com/watch?v=QjzIClyx5ak ( Installation for Windows )
