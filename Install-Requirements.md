@@ -35,6 +35,7 @@ If Teensyduino modifies your copy of Arduino before you confirm, recent versions
 ##Install Step 3: Run Teensyduino Installer
 
 The Teensyduino installer adds the necessary support files to Arduino.
+
 ![teensyduino_installer](https://cloud.githubusercontent.com/assets/17976841/20053671/3fd93a04-a50c-11e6-88d3-98a0bac34d31.png)
 
 On Windows, this driver allows to you access the serial device type. This step is not necessary and does not appear on Mac OS-X and Linux.
