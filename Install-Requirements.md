@@ -35,20 +35,17 @@ If Teensyduino modifies your copy of Arduino before you confirm, recent versions
 ##Install Step 3: Run Teensyduino Installer
 
 The Teensyduino installer adds the necessary support files to Arduino.
-![](https://www.pjrc.com/teensy/teensyduino_installer.png)
+![teensyduino_installer](https://cloud.githubusercontent.com/assets/17976841/20053671/3fd93a04-a50c-11e6-88d3-98a0bac34d31.png)
 
 On Windows, this driver allows to you access the serial device type. This step is not necessary and does not appear on Mac OS-X and Linux.
-![](https://www.pjrc.com/teensy/teensyduino_installer_2.png)
-
+![teensyduino_installer_2](https://cloud.githubusercontent.com/assets/17976841/20053674/4037b264-a50c-11e6-8fb3-d7b974683711.png)
 Select the location where you extracted the Arduino Software. The Next button will only activate when a supported version of the Arduino Software is found.
-![](https://www.pjrc.com/teensy/teensyduino_installer_3.png)
-
+![teensyduino_installer_3](https://cloud.githubusercontent.com/assets/17976841/20053673/4031e44c-a50c-11e6-8d75-eed605383b07.png)
 Teensyduino can automatically install many libraries that are tested and verified to work with Teensy.
-![](https://www.pjrc.com/teensy/teensyduino_installer_4.png)
+![teensyduino_installer_4](https://cloud.githubusercontent.com/assets/17976841/20053675/4038477e-a50c-11e6-929a-b62468c056c4.png)
 
 The installer will copy all the necessary files into your Arduino Software.
-![](https://www.pjrc.com/teensy/teensyduino_installer_5.png)
+![teensyduino_installer_5](https://cloud.githubusercontent.com/assets/17976841/20053676/405bd6b2-a50c-11e6-834a-506fa82589ab.png)
 
 When installation is finished, you will see this final screen. Just click Done to quit the installer.
 
-![](https://www.pjrc.com/teensy/teensyduino_installer_6.png)
