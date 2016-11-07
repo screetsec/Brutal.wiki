@@ -5,6 +5,9 @@ Future versions of Teensyduino will drop support for Arduino 1.6.8 and 1.6.10.
 On Macintosh, Arduino 1.6.1 (the last compatible with Snow Leopard) is also supported.
 On Linux, PJRC tests X86 on Ubuntu and ARM on Raspbian. Other distros may work, but are not supported.
 
+### Arduino Software
+* First you must download [Arduino Software](http://www.arduino.cc/en/Main/Software)
+
 ###Teensyduino Files:
 
 * [Macintosh OS-X Installer](https://www.pjrc.com/teensy/td_130/TeensyduinoInstall.dmg)
