@@ -11,10 +11,10 @@ On Linux, PJRC tests X86 on Ubuntu and ARM on Raspbian. Other distros may work, 
 ###Teensyduino Files:
 
 * [Macintosh OS-X Installer](https://www.pjrc.com/teensy/td_130/TeensyduinoInstall.dmg)
-* [Linux Installer (X86 32 bit)](https://www.pjrc.com/teensy/td_130/TeensyduinoInstall.linux32)
-* [Linux Installer (X86 64 bit)](https://www.pjrc.com/teensy/td_130/TeensyduinoInstall.linux64)
-* [Linux Installer (ARM / Raspberry Pi)](https://www.pjrc.com/teensy/td_130/TeensyduinoInstall.linuxarm)
-* [Windows XP / 7 / 8 / 10 Installer](https://www.pjrc.com/teensy/td_130/TeensyduinoInstall.exe)
+* [Linux Installer (X86 32 bit)](https://www.pjrc.com/teensy/td_download.html)
+* [Linux Installer (X86 64 bit)](https://www.pjrc.com/teensy/td_download.html)
+* [Linux Installer (ARM / Raspberry Pi)](https://www.pjrc.com/teensy/td_download.html)
+* [Windows XP / 7 / 8 / 10 Installer](https://www.pjrc.com/teensy/td_download.html)
 
 ###Other Files:
 
